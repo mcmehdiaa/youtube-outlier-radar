@@ -1,0 +1,36 @@
+name: Leader YouTube Outlier Radar (US)
+
+on:
+  schedule:
+    - cron: "30 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-outliers:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run US YouTube Outlier Radar
+        run: python3 scripts/fetch_outliers.py
+
+      - name: Commit updated outliers.json
+        run: |
+          git config user.name "leader-outlier-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add outliers.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily YouTube outliers"
+            git push
+          else
+            echo "No changes in outliers.json"
+          fi
