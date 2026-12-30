@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-12-30T10:25:28Z",
+  "generated_at_utc": "2026-12-30T12:59:51Z",
   "min_views_gate": 250000,
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "video_id": "eaTSCGzkLOA",
@@ -10,8 +10,8 @@
       "channel_name": "reza tito",
       "title": "I just wanted to earn enough money to buy my wife the gift she’s always wanted, but I couldn’t😭💰",
       "url": "https://www.youtube.com/shorts/eaTSCGzkLOA",
-      "views": 1109803,
-      "views_label": "1.11M",
+      "views": 1127567,
+      "views_label": "1.13M",
       "published_at": "2026-12-28T19:29:34+00:00"
     },
     {
@@ -20,8 +20,8 @@
       "channel_name": "Cool Girl",
       "title": "ALL CATS ARE SO CUTE!!🥹😻",
       "url": "https://www.youtube.com/shorts/vfVJ57Y--X8",
-      "views": 578961,
-      "views_label": "579K",
+      "views": 652097,
+      "views_label": "652K",
       "published_at": "2026-12-29T16:00:04+00:00"
     },
     {
@@ -30,9 +30,19 @@
       "channel_name": "reza tito",
       "title": "I just want to work hard and earn more money so I can make my wife happy with beautiful gifts😭",
       "url": "https://www.youtube.com/shorts/D6FqTX-xfpA",
-      "views": 441586,
-      "views_label": "442K",
+      "views": 549051,
+      "views_label": "549K",
       "published_at": "2026-12-29T13:14:08+00:00"
+    },
+    {
+      "video_id": "lt7QZIF7nMA",
+      "channel_handle": "@rezatito-q8b",
+      "channel_name": "reza tito",
+      "title": "My bro My brooooo…",
+      "url": "https://www.youtube.com/shorts/lt7QZIF7nMA",
+      "views": 277290,
+      "views_label": "277K",
+      "published_at": "2026-12-29T14:35:47+00:00"
     }
   ],
   "errors": []
