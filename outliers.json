@@ -1,48 +1,38 @@
 {
   "ok": true,
-  "generated_at_utc": "2026-12-30T12:59:51Z",
+  "generated_at_utc": "2026-12-31T13:20:04Z",
   "min_views_gate": 250000,
-  "count": 4,
+  "count": 3,
   "items": [
     {
-      "video_id": "eaTSCGzkLOA",
+      "video_id": "qrE3CiDRR10",
       "channel_handle": "@rezatito-q8b",
       "channel_name": "reza tito",
-      "title": "I just wanted to earn enough money to buy my wife the gift she’s always wanted, but I couldn’t😭💰",
-      "url": "https://www.youtube.com/shorts/eaTSCGzkLOA",
-      "views": 1127567,
-      "views_label": "1.13M",
-      "published_at": "2026-12-28T19:29:34+00:00"
+      "title": "We just want to help the baby fish get back to its mom and dad🐟😭",
+      "url": "https://www.youtube.com/shorts/qrE3CiDRR10",
+      "views": 578777,
+      "views_label": "579K",
+      "published_at": "2026-12-30T11:56:53+00:00"
     },
     {
-      "video_id": "vfVJ57Y--X8",
+      "video_id": "FSboH3okRqM",
+      "channel_handle": "@rezatito-q8b",
+      "channel_name": "reza tito",
+      "title": "My brother keeps challenging me with this filter, and I lose every single time😭👀",
+      "url": "https://www.youtube.com/shorts/FSboH3okRqM",
+      "views": 453955,
+      "views_label": "454K",
+      "published_at": "2026-12-30T14:43:06+00:00"
+    },
+    {
+      "video_id": "woN21eiCC6g",
       "channel_handle": "@Fajne_konto",
       "channel_name": "Cool Girl",
-      "title": "ALL CATS ARE SO CUTE!!🥹😻",
-      "url": "https://www.youtube.com/shorts/vfVJ57Y--X8",
-      "views": 652097,
-      "views_label": "652K",
-      "published_at": "2026-12-29T16:00:04+00:00"
-    },
-    {
-      "video_id": "D6FqTX-xfpA",
-      "channel_handle": "@rezatito-q8b",
-      "channel_name": "reza tito",
-      "title": "I just want to work hard and earn more money so I can make my wife happy with beautiful gifts😭",
-      "url": "https://www.youtube.com/shorts/D6FqTX-xfpA",
-      "views": 549051,
-      "views_label": "549K",
-      "published_at": "2026-12-29T13:14:08+00:00"
-    },
-    {
-      "video_id": "lt7QZIF7nMA",
-      "channel_handle": "@rezatito-q8b",
-      "channel_name": "reza tito",
-      "title": "My bro My brooooo…",
-      "url": "https://www.youtube.com/shorts/lt7QZIF7nMA",
-      "views": 277290,
-      "views_label": "277K",
-      "published_at": "2026-12-29T14:35:47+00:00"
+      "title": "WHO IS THE BEST SINGER?🤔🎵",
+      "url": "https://www.youtube.com/shorts/woN21eiCC6g",
+      "views": 293733,
+      "views_label": "294K",
+      "published_at": "2026-12-30T20:00:35+00:00"
     }
   ],
   "errors": []
