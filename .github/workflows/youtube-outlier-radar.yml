@@ -1,8 +1,9 @@
-name: Leader YouTube Outlier Radar (US)
+name: Leader YouTube Outlier Radar & My Channels Sync (US)
 
 on:
   schedule:
-    - cron: "30 5 * * *"
+    # Runs every 6 hours from GitHub US runners
+    - cron: "30 */6 * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,17 +21,17 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Run US YouTube Outlier Radar
+      - name: Run US YouTube Outlier Radar & Owned Channels Sync
         run: python3 scripts/fetch_outliers.py
 
-      - name: Commit updated outliers.json
+      - name: Commit updated outliers.json and my_channels.json
         run: |
           git config user.name "leader-outlier-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add outliers.json
+          git add outliers.json my_channels.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update daily YouTube outliers"
+            git commit -m "Sync YouTube outliers & owned channels (V9.2)"
             git push
           else
-            echo "No changes in outliers.json"
+            echo "No changes in outliers.json or my_channels.json"
           fi
